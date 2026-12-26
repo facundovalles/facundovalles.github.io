@@ -157,7 +157,7 @@ const P=[{id:'jota',n:'JOTA',d:'Sistema de mobiliario escolar, 2025',c:'Mobiliar
 const $=i=>document.getElementById(i),cats=[...new Set(P.map(p=>p.c))];
 const grid=c=>{const l=P.filter(p=>!c||p.c===c);$('grilla').innerHTML=l.map((p,i)=>`<a class="tile ${i?'':'big'}" href="#${p.id}"><img src="${p.img}" alt=""><span><b>${p.n}</b>${p.d}</span></a>`).join('')+(c?'':'<div class="tile empty">Próximo proyecto</div>'.repeat(pend))};
 grid('');
-// En cada clic en un filtro: los cuadrados se achican y se van, la grilla queda vacía un momento y los del grupo suben de a uno.
+// En cada clic en un filtro: los cuadrados se achican y se van, la grilla queda vacía un momento y los del grupo suben de a uno (en Todos, más lento).
 // Si el sistema pide reducir movimiento, solo se funden.
 let turno=0;
 const cambiar=async c=>{const g=$('grilla'),t=++turno,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -166,7 +166,7 @@ await Promise.all([...g.children].map(x=>x.animate({opacity:0,transform:quieto?'
 await new Promise(r=>setTimeout(r,200));
 if(t!==turno)return;
 grid(c);g.style.minHeight='';
-[...g.children].forEach((x,i)=>x.animate([{opacity:0,transform:quieto?'none':'translateY(70px)'},{opacity:1,transform:'none'}],{duration:600,delay:i*Math.min(160,1000/g.children.length),easing:'cubic-bezier(.2,.7,.3,1)',fill:'backwards'}))};
+[...g.children].forEach((x,i)=>x.animate([{opacity:0,transform:quieto?'none':'translateY(70px)'},{opacity:1,transform:'none'}],{duration:c?600:900,delay:i*(c?Math.min(160,1000/g.children.length):Math.min(350,2800/g.children.length)),easing:'cubic-bezier(.2,.7,.3,1)',fill:'backwards'}))};
 if(cats.length>1){$('filtros').innerHTML=['',...cats].map((c,i)=>`<button data-c="${c}" aria-pressed="${!i}">${c||'Todos'}</button>`).join('');$('filtros').onclick=e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('filtros').children)x.ariaPressed=x===b;cambiar(b.dataset.c)}}else $('filtros').hidden=true;
 const V=[...document.querySelectorAll('[data-v]')];
 const go=()=>{const h=location.hash.slice(1),v=V.some(x=>x.dataset.v===h)?h:'inicio';for(const x of V)x.hidden=x.dataset.v!==v;
