@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Portafolio de Facundo</title>
+<meta name="description" content="Portafolio de diseño industrial de Facundo Valles: mobiliario, productos en chapa plegada y equipamiento.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Facundo Valles, diseño industrial">
+<meta property="og:description" content="Portafolio de diseño industrial de Facundo Valles: mobiliario, productos en chapa plegada y equipamiento.">
+<meta property="og:url" content="https://facundovalles.github.io/">
+<meta property="og:image" content="https://facundovalles.github.io/img/portada.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--ink:#17191c;--soft:#5b6066;--line:#dfe1e4;--blue:#2c6288}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 "Nunito Sans","Segoe UI",sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+h1,h2,h3,p,figure,dl,dd{margin:0}h1,h2,h3{line-height:1.1;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(34px,4vw,50px)}h2{font-size:clamp(26px,2.6vw,34px)}h3{font-size:18px;line-height:1.3}
+a{color:inherit}img{display:block;width:100%;height:auto}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+header{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:0 28px;align-items:center;padding:8px max(2.4vw,16px)}
+header a{line-height:44px;text-decoration:none;font-weight:700;font-size:15px;color:var(--soft)}
+header>a{margin-right:auto;font-weight:800;font-size:17px;color:var(--ink)}
+header a:hover,header a[aria-current]{color:var(--ink)}header nav a[aria-current]{box-shadow:inset 0 -2px var(--ink)}
+nav{display:flex;gap:28px;white-space:nowrap}
+.hero{position:relative;height:min(82vh,62vw);min-height:440px;background:#9dacc5;overflow:hidden}
+.hero img{height:100%;object-fit:cover;object-position:70% 55%}
+.hero div{position:absolute;left:max(2.4vw,16px);top:50%;transform:translateY(-50%);width:min(35vw,440px);color:#0f1c2c}
+.hero p{margin-top:14px;font-size:18px;line-height:1.5}
+.filters{display:flex;flex-wrap:wrap;gap:0 24px;padding:12px max(2.4vw,16px)}
+.filters button{border:0;background:none;font:700 15px/44px "Nunito Sans",sans-serif;color:var(--soft);padding:0;cursor:pointer}.filters button[aria-pressed=true]{color:var(--ink);box-shadow:inset 0 -2px var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-block:16px}
+.tile{position:relative;aspect-ratio:1;overflow:hidden;color:#fff;text-decoration:none;display:block}
+.tile.big{grid-area:span 2/span 2}
+.tile img{height:100%;object-fit:cover;transition:transform .5s}.tile:hover img{transform:scale(1.03)}
+.tile span{position:absolute;inset:auto 0 0;padding:20px 28px;background:#101820c4;font-size:16px;line-height:1.4}.tile b{display:block;font-size:22px;font-weight:800}
+.empty{background:#eceef0;color:var(--soft);display:grid;place-content:center;text-align:center;padding:16px}
+.case{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);padding:32px max(2.4vw,16px) 0;align-items:start}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:32px 16px}.pics>*{grid-column:span 2}.pics>.h{grid-column:span 1}
+figcaption{padding-top:10px;color:var(--soft);font-size:15px;max-width:62ch}figcaption b{color:var(--ink)}
+.h img{aspect-ratio:1;object-fit:cover}.h img.in{object-fit:contain}
+.info{position:sticky;top:92px}.info p{margin-top:16px}
+dl{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}dl div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding-block:4px;font-size:15px}dt{font-weight:700}dd{color:var(--soft)}
+.todo{color:#b3370f;border-bottom:1px dashed}
+.wide{padding:clamp(48px,6vw,88px) max(2.4vw,16px) 0}.wide>p{margin:10px 0 24px;max-width:64ch;color:var(--soft)}
+.scroll{overflow-x:auto}.scroll img{min-width:860px}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:24px}.four img{aspect-ratio:1;max-width:260px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}.seq{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px;align-items:start}.fire{display:grid;grid-template-columns:1fr 1fr;gap:20px 16px}.fire img{aspect-ratio:1;object-fit:contain;background:#f6f7f6}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 16px;margin-top:24px}.steps .two{grid-column:span 2}.steps img{height:auto}
+table{width:100%;min-width:680px;border-collapse:collapse;margin-top:24px;font-size:15px}th,td{text-align:left;padding:9px 16px 9px 0;border-bottom:1px solid var(--line)}td{color:var(--soft)}td:nth-child(2){color:var(--ink);font-weight:700}.plan{max-width:900px}
+.back{display:inline-block;margin:48px max(2.4vw,16px) 0;font-weight:700;line-height:44px}
+.page{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);padding:clamp(32px,5vw,72px) max(2.4vw,16px) 0;align-items:start}
+.page p{margin-top:18px;max-width:60ch;font-size:18px}.page dl{font-size:16px}
+footer{margin-top:clamp(56px,7vw,96px);border-top:1px solid var(--line);padding:24px max(2.4vw,16px);font-size:14px;color:var(--soft)}
+@media(max-width:820px){.case,.page{grid-template-columns:minmax(0,1fr)}.info{position:static;order:-1}.grid{grid-template-columns:1fr 1fr}.four,.steps{grid-template-columns:1fr 1fr}.seq{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){header>a{width:100%}nav{gap:22px}.hero{height:auto;display:flex;flex-direction:column-reverse}.hero div{position:static;transform:none;width:auto;padding:28px 16px 0}.hero p{font-size:17px}.hero img{height:auto;aspect-ratio:1;object-position:88% 50%}.tile span{padding:14px 16px}.pics>.h{grid-column:span 2}.grid{grid-template-columns:minmax(0,1fr)}.tile.big{grid-area:auto}.empty{aspect-ratio:3}.three,.steps{grid-template-columns:minmax(0,1fr)}.steps .two{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){.tile img{transition:none}}
+</style></head><body>
+<header><a href="#inicio">Facundo Valles</a><nav><a href="#inicio">Proyectos</a><a href="#sobre-mi">Sobre mí</a></nav></header>
+<main>
+<div data-v="inicio">
+<section class="hero"><img src="img/portada.jpg" alt="Cuatro módulos de mobiliario escolar JOTA cerrados y apilados, con una silla a medio sacar"><div><h1>Facundo Valles</h1><p>Estudiante de diseño industrial. Trabajo en una metalúrgica.</p></div></section>
+<div class="filters" id="filtros"></div><section class="grid" id="grilla" aria-label="Proyectos"></section>
+</div>
+<article data-v="jota" hidden>
+<div class="case"><div class="pics">
+<figure><img src="img/abierto.jpg" alt="Silla y mesa JOTA desplegadas"><figcaption><b>Abierto.</b> Mesa y silla en la configuración tradicional del aula.</figcaption></figure>
+<figure class="h"><img src="img/cerrado.jpg" alt="El conjunto cerrado en un solo bloque"><figcaption><b>Cerrado.</b> La silla se guarda dentro de la mesa para trasladar y almacenar.</figcaption></figure>
+<figure class="h"><img class="in" src="img/respaldo.jpg" alt="Posiciones del respaldo de la silla al rebatirse"><figcaption><b>Respaldo rebatible.</b> El vínculo con forma de jota lo ancla en su lugar.</figcaption></figure>
+<figure><img src="img/articulacion.jpg" alt="Detalle de la articulación de la pata de la mesa"><figcaption><b>Articulación.</b> El vínculo que permite plegar la base de la mesa.</figcaption></figure>
+<figure><img src="img/usos.jpg" alt="Tres estudiantes usan los módulos en ronda, a distintas alturas"><figcaption><b>Usos alternativos.</b> Distintos planos de trabajo para salir de la disposición frontal clásica.</figcaption></figure>
+<figure><img src="img/elementos.jpg" alt="Los tres elementos del sistema separados"><figcaption><b>Tres elementos.</b> Superficies de trabajo, asiento y un espacio de guardado que va debajo de la mesa o del asiento.</figcaption></figure>
+</div>
+<div class="info"><h1>JOTA</h1>
+<p>Sistema de mobiliario escolar pensado para aprovechar mejor el espacio del aula y facilitar su traslado.</p>
+<p>La mesa y la silla se pliegan en un solo bloque que se guarda, se mueve y se apila. Abierto, funciona como un puesto tradicional. Sus partes también se usan por separado, a otras alturas, para trabajar en ronda o en grupo.</p>
+<dl><div><dt>Año</dt><dd>2025</dd></div><div><dt>Tipo</dt><dd>Mobiliario escolar</dd></div><div><dt>Autores</dt><dd>Facundo Valles y Andrea Luz Wawrziniak</dd></div><div><dt>Contexto</dt><dd>Trabajo práctico, FAUD, Universidad Nacional de Córdoba</dd></div><div><dt>Materiales</dt><dd>Polipropileno inyectado y caño de 19 mm</dd></div></dl></div></div>
+<section class="wide"><h2>Del traslado al uso</h2><p>Seis pasos, desde que se lleva el módulo cerrado hasta que el estudiante se sienta.</p><div class="scroll" tabindex="0" role="group" aria-label="Secuencia de uso"><img src="img/secuencia.jpg" alt="Secuencia: cargado, traslado, retiro de la silla, despliegue de la mesa, despliegue de la silla y uso"></div></section>
+<section class="wide"><h2>Pocas piezas, fáciles de cambiar</h2><p>Las placas llevan nervaduras que dan rigidez sin sumar peso. Una misma placa curva sirve de asiento, respaldo y espacio de guardado.</p>
+<div class="pics"><figure class="h"><img class="in" src="img/despiece.jpg" alt="Despiece de la mesa"><figcaption><b>Despiece de la mesa.</b> Estructura de caño y placas de plástico inyectado.</figcaption></figure>
+<figure class="h"><img class="in" src="img/posturas.jpg" alt="Tres posturas de uso con alturas en milímetros"><figcaption><b>Posturas y alturas.</b> Medidas en milímetros.</figcaption></figure></div>
+<div class="four"><figure><img src="img/d1.jpg" alt="Pieza jota atornillada al caño"><figcaption>La pieza jota se repite para colgar accesorios.</figcaption></figure><figure><img src="img/d2.jpg" alt="Guía de la base"><figcaption>Los bajorrelieves guían la silla hasta su lugar de guardado.</figcaption></figure><figure><img src="img/d3.jpg" alt="Borde de la placa con tornillos"><figcaption>Uniones con tornillos para recambiar piezas, con acceso protegido contra el vandalismo.</figcaption></figure><figure><img src="img/d4.jpg" alt="Nervaduras con forma de sol"><figcaption>El sol de las nervaduras toma la iconografía patria.</figcaption></figure></div></section>
+<section class="wide"><h2>Medidas generales</h2><p>En milímetros.</p><div class="scroll" tabindex="0" role="group" aria-label="Medidas generales"><img src="img/medidas.jpg" alt="Vistas acotadas de la mesa y la silla"></div></section>
+<a class="back" href="#inicio">Volver a proyectos</a>
+</article>
+<article data-v="anafe" hidden>
+<div class="case"><div class="pics">
+<figure><img src="img/anafe-principal.jpg" alt="Render del anafe abierto de un lado, con una olla y una asadera"><figcaption><b>Cocinar y servir.</b> La olla sobre el quemador central y la asadera en el lateral extendido.</figcaption></figure>
+<figure><img src="img/anafe-extendido.jpg" alt="Prototipo del anafe totalmente extendido sobre una mesa"><figcaption><b>Extendido.</b> Tres zonas de calor en línea. Foto del prototipo.</figcaption></figure>
+<figure class=h><img src="img/anafe-compacto.jpg" alt="Prototipo cerrado, visto desde arriba"><figcaption><b>Compacto.</b> Cerrado ocupa solo el cuerpo central.</figcaption></figure>
+<figure class=h><img src="img/anafe-semi.jpg" alt="Prototipo semi extendido con una olla y un jarro"><figcaption><b>Semi extendido.</b> Se abre de un solo lado cuando hace falta menos lugar.</figcaption></figure>
+<figure><img src="img/anafe-olla.jpg" alt="Prototipo extendido con una asadera, una olla y una cazuela"><figcaption><b>En uso.</b> Asadera, olla y cazuela al mismo tiempo.</figcaption></figure>
+<figure><img src="img/anafe-mesa.jpg" alt="Render del anafe en el centro de una mesa servida"><figcaption><b>En la mesa.</b> La comida se mantiene caliente y al alcance de todos.</figcaption></figure>
+</div>
+<div class="info"><h1>Anafe portátil expandible</h1>
+<p>Dispositivo de cocción en chapa plegada para comidas de olla en reuniones con mucha gente.</p>
+<p>En esas comidas suele faltar lugar, tanto en la mesa como en la cocina. El anafe cocina y después mantiene la comida caliente durante el consumo. Se extiende hacia los dos lados según cuántos recipientes haya, y cerrado se guarda en un estante.</p>
+<dl><div><dt>Año</dt><dd>2025</dd></div><div><dt>Tipo</dt><dd>Artefacto de cocina</dd></div><div><dt>Autores</dt><dd>Lucio Raiquén Camargo, Facundo Valles y Andrea Luz Wawrziniak</dd></div><div><dt>Contexto</dt><dd>Trabajo práctico, FAUD, Universidad Nacional de Córdoba</dd></div><div><dt>Materiales</dt><dd>Acero 304 de 1 mm y agarres de poliamida</dd></div><div><dt>Combustible</dt><dd>Bioetanol</dd></div></dl></div></div>
+<section class="wide"><h2>De la chapa al producto</h2><p>Seis componentes salen de chapa cortada y plegada. Las líneas punteadas marcan los pliegues.</p><div class="scroll" tabindex="0" role="group" aria-label="Desarrollos de chapa"><img src="img/anafe-chapa.jpg" alt="Desarrollos planos y perfiles plegados de los componentes 1 a 6, con sus cantidades"></div>
+<figure style="margin-top:24px"><div class="scroll" tabindex="0" role="group" aria-label="Despiece"><img src="img/anafe-despiece.jpg" alt="Despiece del anafe con doce componentes numerados"></div><figcaption><b>Despiece.</b> Cuerpo central, guías, quemadores, reguladores y agarres.</figcaption></figure></section>
+<section class="wide"><h2>Guías que se extienden</h2><p>Las guías ranuradas corren sobre ejes y permiten abrir cada lado por separado.</p>
+<div class="four"><figure><img src="img/anafe-guia1.jpg" alt="Eje de unión entre las dos guías, visto de afuera"><figcaption>Eje de unión de ambas guías, desde afuera.</figcaption></figure><figure><img src="img/anafe-guia2.jpg" alt="El mismo eje visto desde adentro"><figcaption>El mismo eje, desde adentro.</figcaption></figure><figure><img src="img/anafe-guia3.jpg" alt="Unión de la guía mayor con el cuerpo central"><figcaption>Unión de la guía mayor con el cuerpo central.</figcaption></figure><figure><img src="img/anafe-jarro.jpg" alt="Jarro enlozado apoyado sobre un quemador lateral"><figcaption>Apoyo para jarros en el quemador lateral.</figcaption></figure></div></section>
+<section class="wide"><h2>Un producto, tres usos</h2>
+<div class="three"><figure><img src="img/anafe-uso1.jpg" alt="Anafe compacto con olla y cazuelas"><figcaption>Compacto, para mantener la temperatura mientras se come.</figcaption></figure><figure><img src="img/anafe-uso2.jpg" alt="Anafe semi extendido con olla y asadera"><figcaption>Semi extendido, para cocinar y mantener caliente a la vez.</figcaption></figure><figure><img src="img/anafe-uso3.jpg" alt="Anafe compacto con una olla grande"><figcaption>Compacto, para cocinar.</figcaption></figure></div></section>
+<section class="wide"><h2>Del encendido al guardado</h2><p>Se enciende, se cocina, se abre para servir y se vuelve a cerrar para guardarlo.</p>
+<div class="seq"><figure><img src="img/anafe-secuencia.jpg" alt="Ocho pasos: encender, cocinar, extender, servir, comer, retirar, cerrar y guardar en un estante"></figure>
+<div class="fire"><figure><img src="img/anafe-fuego1.jpg" alt="Mano que vierte bioetanol en el quemador"><figcaption>Se carga el bioetanol.</figcaption></figure><figure><img src="img/anafe-fuego2.jpg" alt="Mano que acerca una llama al quemador"><figcaption>Se enciende la llama.</figcaption></figure><figure><img src="img/anafe-fuego3.jpg" alt="Reguladores que se deslizan para abrir o cerrar el paso de la llama"><figcaption>La llama se regula desde los costados.</figcaption></figure><figure><img src="img/anafe-fuego4.jpg" alt="Mano que devuelve el combustible a su bidón"><figcaption>El combustible que sobra vuelve a su envase.</figcaption></figure></div></div></section>
+<a class="back" href="#inicio">Volver a proyectos</a>
+</article>
+<article data-v="arix" hidden>
+<div class="case"><div class="pics">
+<figure><img src="img/arix-estacion.jpg" alt="Render de la estación ARIX desplegada sobre césped"><figcaption><b>Desplegada.</b> Zona de poleas a la izquierda, guardado al centro y press de banca a la derecha.</figcaption></figure>
+<figure><img src="img/arix-parque.jpg" alt="Render de varias personas que entrenan con ARIX en un parque"><figcaption><b>En el parque.</b> Varios grupos entrenan al mismo tiempo alrededor de la estación.</figcaption></figure>
+<figure class=h><img src="img/arix-cerrado.jpg" alt="Estación cerrada con el panel guardado"><figcaption><b>Cerrada.</b> Todo viaja en un solo carro con ruedas.</figcaption></figure>
+<figure class=h><img src="img/arix-panel.jpg" alt="Panel perforado naranja unido a una espaldera"><figcaption><b>Subsistema 4.</b> Un panel independiente: de un lado se guardan cosas y del otro se entrena.</figcaption></figure>
+<figure><img src="img/arix-delimitar.jpg" alt="Paneles rojos unidos en zigzag sobre césped"><figcaption><b>Delimitar el espacio.</b> Los paneles arman el sector de cada grupo según lo que necesite el profesor.</figcaption></figure>
+</div>
+<div class="info"><h1>ARIX</h1>
+<p>Estación de entrenamiento físico para grupos masivos al aire libre.</p>
+<p>En estos entrenamientos, cada profesor suele cargar solo con los elementos de su grupo y caminar distancias largas para llevarlos y devolverlos. ARIX reúne el guardado, el traslado y los puestos de ejercicio en un carro que se despliega en el lugar.</p>
+<dl><div><dt>Año</dt><dd>2025</dd></div><div><dt>Tipo</dt><dd>Equipamiento deportivo</dd></div><div><dt>Autores</dt><dd>Lara Agostina Solares, Facundo Valles y Andrea Luz Wawrziniak</dd></div><div><dt>Contexto</dt><dd>Trabajo práctico, FAUD, Universidad Nacional de Córdoba</dd></div><div><dt>Materiales</dt><dd>Chapa plegada de acero, acrílico y madera</dd></div></dl></div></div>
+<section class="wide"><h2>Del remolque al entrenamiento</h2><div class="steps"><figure><img src="img/arix-paso1.jpg" alt="Estación cerrada sobre un remolque"><figcaption><b>1.</b> Se transporta sobre el remolque.</figcaption></figure><figure><img src="img/arix-paso2.jpg" alt="Persona que cuelga una mancuerna"><figcaption><b>2.</b> Se cargan los elementos.</figcaption></figure><figure><img src="img/arix-paso3.jpg" alt="Persona que empuja la estación"><figcaption><b>3.</b> Se traslada sobre sus ruedas.</figcaption></figure><figure><img src="img/arix-paso4.jpg" alt="Dos personas que extienden los carros"><figcaption><b>4.</b> Se despliegan los subsistemas 1 y 2.</figcaption></figure><figure class=two><img src="img/arix-paso5.jpg" alt="Detalles del freno de la rueda y de la pata con el pie"><figcaption><b>5.</b> Se fija en el lugar con los frenos y las patas.</figcaption></figure><figure><img src="img/arix-paso6.jpg" alt="Persona que saca el panel naranja"><figcaption><b>6.</b> Se retira el subsistema 4.</figcaption></figure><figure><img src="img/arix-paso7.jpg" alt="Persona que cuelga un módulo en el panel"><figcaption><b>7.</b> Se cuelgan los módulos con los elementos.</figcaption></figure></div></section>
+<section class="wide"><h2>Módulos intercambiables</h2><p>Se enganchan en el panel perforado y se cambian según los elementos que use cada grupo. Así los alumnos tienen todo a mano.</p>
+<div class="three"><figure><img src="img/arix-micro1.jpg" alt="Soporte violeta con una mancuerna"><figcaption>Soporte para mancuernas.</figcaption></figure><figure><img src="img/arix-micro2.jpg" alt="Soporte violeta con una pesa rusa"><figcaption>Soporte para pesas rusas.</figcaption></figure><figure><img src="img/arix-micro3.jpg" alt="Contenedor violeta con colchonetas"><figcaption>Contenedor para elementos planos.</figcaption></figure></div></section>
+<section class="wide"><h2>Detalles de funcionamiento</h2>
+<div class="four"><figure><img src="img/arix-guia.jpg" alt="Detalle de la guía entre dos carros de chapa"><figcaption>Los carros se extienden sobre guías macho-hembra.</figcaption></figure><figure><img src="img/arix-polea.jpg" alt="Brazo metálico con poleas"><figcaption>El brazo de la polea gira para acomodar el ejercicio.</figcaption></figure><figure><img src="img/arix-patas.jpg" alt="Pata que se despliega a mano"><figcaption>Las patas desplegables dan estabilidad al panel.</figcaption></figure><figure><img src="img/arix-estacas.jpg" alt="Estaca con rosca que entra en el suelo"><figcaption>Estacas autoperforantes que lo fijan al suelo.</figcaption></figure></div></section>
+<section class="wide"><h2>Pensada para fabricarse en chapa</h2><p>La estructura es de chapa cortada por CNC y plegada. El tratamiento superficial permite usar los colores de cada gimnasio, y el acrílico deja ver qué hay guardado.</p>
+<div class="scroll" tabindex="0" role="group" aria-label="Despiece"><img src="img/arix-despiece.jpg" alt="Despiece de la estación con trece componentes numerados"></div>
+<div class="scroll" tabindex="0" role="group" aria-label="Tabla de componentes"><table><thead><tr><th>N.º</th><th>Componente</th><th>Material</th><th>Proceso</th><th>Unión</th></tr></thead><tbody><tr><td>1</td><td>Subsistema 1</td><td>Acrílico</td><td>Corte CNC</td><td>Adhesivo a base de solvente</td></tr><tr><td>2</td><td>Subsistema 3</td><td>Chapa de acero galvanizado</td><td>Corte CNC y plegado</td><td>Soldadura</td></tr><tr><td>3</td><td>Agarre</td><td>Madera</td><td>Corte</td><td>Uniones mecánicas</td></tr><tr><td>4</td><td>Soporte de barras (2)</td><td>Chapa de acero galvanizado</td><td>Corte CNC y plegado</td><td>Uniones mecánicas</td></tr><tr><td>5</td><td>Apoyo de barras (4)</td><td>Chapa de acero galvanizado</td><td>Corte CNC</td><td>Soldadura</td></tr><tr><td>6</td><td>Colchoneta</td><td>Goma EVA y cuero sintético</td><td>Costura</td><td>Adhesivos</td></tr><tr><td>7</td><td>Subsistema 2</td><td>Chapa de acero galvanizado</td><td>Corte CNC</td><td>Soldadura</td></tr><tr><td>8</td><td>Pata desplegable (2)</td><td>Chapa de acero 1010</td><td>Corte CNC y plegado</td><td>Uniones mecánicas</td></tr><tr><td>9</td><td>Ruedas chicas (2)</td><td>Chapa y caucho</td><td>Estampado</td><td>Uniones mecánicas</td></tr><tr><td>10</td><td>Polea doble</td><td>Chapa de acero 1010</td><td>Corte CNC y estampado</td><td>Uniones mecánicas</td></tr><tr><td>11</td><td>Polea simple</td><td>Chapa de acero 1010</td><td>Corte CNC y estampado</td><td>Uniones mecánicas</td></tr><tr><td>12</td><td>Manillar</td><td>Cuero sintético</td><td>Costura</td><td>Adhesivos</td></tr><tr><td>13</td><td>Ruedas grandes (4)</td><td>Chapa y caucho</td><td>Estampado</td><td>Uniones mecánicas</td></tr></tbody></table></div></section>
+<section class="wide"><h2>Medidas generales</h2><p>Desplegada mide 3,2 m de largo, 78 cm de profundidad y 1,8 m de alto. Cotas en milímetros.</p><img class="plan" src="img/arix-vistas.jpg" alt="Vistas acotadas de la estación desplegada"></section>
+<a class="back" href="#inicio">Volver a proyectos</a>
+</article>
+<section class="page" data-v="sobre-mi" hidden><img src="img/aula.jpg" alt="Render de un aula equipada con JOTA">
+<div><h1>Sobre mí</h1><p>Soy Facundo Valles. Estoy en el último nivel de la carrera de diseño industrial y trabajo hace varios años en una metalúrgica.</p>
+<dl><div><dt>Estudios</dt><dd>Diseño Industrial, FAUD, Universidad Nacional de Córdoba</dd></div><div><dt>Trabajo</dt><dd>Metalúrgica</dd></div></dl></div></section>
+
+</main>
+<footer>Facundo Valles, diseño industrial</footer>
+<script>{
+// Para sumar un proyecto: agregarlo acá y crear su <article data-v="id">.
+// Los filtros aparecen solos cuando hay más de una categoría.
+const P=[{id:'jota',n:'JOTA',d:'Sistema de mobiliario escolar, 2025',c:'Mobiliario',img:'img/abierto.jpg'},
+{id:'anafe',n:'Anafe portátil',d:'Cocción expandible en chapa plegada, 2025',c:'Cocina',img:'img/anafe-tapa.jpg'},
+{id:'arix',n:'ARIX',d:'Estación de entrenamiento físico, 2025',c:'Deporte',img:'img/arix-tapa.jpg'}],pend=0;
+const $=i=>document.getElementById(i),cats=[...new Set(P.map(p=>p.c))];
+const grid=c=>{const l=P.filter(p=>!c||p.c===c);$('grilla').innerHTML=l.map((p,i)=>`<a class="tile ${i?'':'big'}" href="#${p.id}"><img src="${p.img}" alt=""><span><b>${p.n}</b>${p.d}</span></a>`).join('')+(c?'':'<div class="tile empty">Próximo proyecto</div>'.repeat(pend))};
+grid('');
+if(cats.length>1){$('filtros').innerHTML=['',...cats].map((c,i)=>`<button data-c="${c}" aria-pressed="${!i}">${c||'Todos'}</button>`).join('');$('filtros').onclick=e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('filtros').children)x.ariaPressed=x===b;grid(b.dataset.c)}}else $('filtros').hidden=true;
+const V=[...document.querySelectorAll('[data-v]')];
+const go=()=>{const h=location.hash.slice(1),v=V.some(x=>x.dataset.v===h)?h:'inicio';for(const x of V)x.hidden=x.dataset.v!==v;
+document.querySelectorAll('nav a').forEach(a=>{const on=a.hash==='#'+(P.some(p=>p.id===v)?'inicio':v);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});scrollTo(0,0)};
+addEventListener('hashchange',go);go();
+}</script></body></html>
