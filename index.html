@@ -44,6 +44,7 @@ figcaption{padding-top:10px;color:var(--soft);font-size:15px;max-width:62ch}figc
 .h img{aspect-ratio:1;object-fit:cover}.h img.in{object-fit:contain}
 .alta img{max-width:640px}
 .h.entera img{aspect-ratio:auto}
+video{display:block;width:100%;height:auto;aspect-ratio:1;background:#f4f4f4}.wide>.sub{margin:40px 0 0}
 @media(min-width:901px){.movil{display:none}}
 .info{position:sticky;top:92px}.info p{margin-top:16px}
 dl{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}dl div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding-block:4px;font-size:15px}dt{font-weight:700}dd{color:var(--soft)}
@@ -154,7 +155,9 @@ footer{margin-top:clamp(56px,7vw,96px);border-top:1px solid var(--line);padding:
 <p>Familia de griferías de uso doméstico para lavadero, cocina y baño, inspirada en la moto Puma.</p>
 <p>La línea busca ser accesible para el mercado argentino y conservar la simplicidad y la elegancia que tenía la motocicleta en su época. El trabajo surgió de un contacto entre la facultad y la empresa de griferías FV.</p>
 <dl><div><dt>Año</dt><dd>2024</dd></div><div><dt>Tipo</dt><dd>Griferías</dd></div><div><dt>Autores</dt><dd>Juan Ignacio Tieti Sarmiento, Facundo Valles y José Maximiliano Canchi Vega</dd></div><div><dt>Contexto</dt><dd>Trabajo práctico, cátedra Diseño Industrial 1B, FAUD, Universidad Nacional de Córdoba</dd></div><div><dt>Terminación</dt><dd>Negro mate con detalles plateados</dd></div></dl></div></div>
-<section class="wide"><h2>Por dentro</h2><p>Despiece y corte de cada grifería.</p>
+<section class="wide"><h2>Por dentro</h2><p>Cómo se arma cada grifería, pieza por pieza. Los componentes internos son una interpretación de los que lleva una grifería real.</p>
+<div class="three"><figure><video src="img/grif-video-lavadero.mp4" poster="img/grif-video-lavadero.jpg" width="1080" height="1080" muted loop playsinline controls preload="none" aria-label="Video del despiece de la grifería de lavadero: las piezas se separan y vuelven a armarse"></video><figcaption>Lavadero.</figcaption></figure><figure><video src="img/grif-video-cocina.mp4" poster="img/grif-video-cocina.jpg" width="1080" height="1080" muted loop playsinline controls preload="none" aria-label="Video del despiece de la grifería de cocina: las piezas se separan y vuelven a armarse"></video><figcaption>Cocina.</figcaption></figure><figure><video src="img/grif-video-bano.mp4" poster="img/grif-video-bano.jpg" width="1080" height="1080" muted loop playsinline controls preload="none" aria-label="Video del despiece de la grifería de baño: las piezas se separan y vuelven a armarse"></video><figcaption>Baño.</figcaption></figure></div>
+<p class="sub">Despiece y corte de cada grifería, tal como los presentamos en el banner.</p>
 <div class="three"><figure><img src="img/grif-despiece-lavadero.jpg" alt="Despiece y corte de la grifería de lavadero"><figcaption>Lavadero.</figcaption></figure><figure><img src="img/grif-despiece-cocina.jpg" alt="Despiece y corte de la grifería de cocina"><figcaption>Cocina.</figcaption></figure><figure><img src="img/grif-despiece-bano.jpg" alt="Despiece y corte de la grifería de baño"><figcaption>Baño.</figcaption></figure></div></section>
 <section class="wide"><h2>Colores</h2><p>Seis terminaciones para toda la línea: plateado brillante, plateado satinado, negro mate, rosado brillante, rosado satinado y dorado brillante.</p><img src="img/grif-esferas.jpg" width="2400" height="860" loading="lazy" alt="Seis esferas sobre mármol con las terminaciones, de izquierda a derecha: plateado brillante, plateado satinado, negro mate, rosado brillante, rosado satinado y dorado brillante"></section>
 <section class="wide"><h2>Medidas generales</h2><p>En milímetros.<span class="movil"> Deslizá cada plano hacia el costado para verlo completo.</span></p>
@@ -203,4 +206,13 @@ const V=[...document.querySelectorAll('[data-v]')];
 const go=()=>{const h=location.hash.slice(1),v=V.some(x=>x.dataset.v===h)?h:'inicio';for(const x of V)x.hidden=x.dataset.v!==v;
 document.querySelectorAll('nav a').forEach(a=>{const on=a.hash==='#'+(P.some(p=>p.id===v)?'inicio':v);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});scrollTo(0,0)};
 addEventListener('hashchange',go);go();
-}</script></body></html>
+}
+// Los videos se reproducen solo mientras están a la vista; si la persona los pausa, quedan en pausa.
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const ver=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:a})=>{
+    if(a){if(!v.frenado)v.play().catch(()=>{})}
+    else{v.frenado=v.paused&&v.currentTime>0;v.pause()}
+  }),{threshold:.35});
+  document.querySelectorAll('video').forEach(v=>ver.observe(v));
+}
+</script></body></html>
