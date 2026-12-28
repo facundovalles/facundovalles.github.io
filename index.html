@@ -43,6 +43,7 @@ nav{display:flex;gap:28px;white-space:nowrap}
 figcaption{padding-top:10px;color:var(--soft);font-size:15px;max-width:62ch}figcaption b{color:var(--ink)}
 .h img{aspect-ratio:1;object-fit:cover}.h img.in{object-fit:contain}
 .alta img{max-width:640px}
+@media(min-width:901px){.movil{display:none}}
 .info{position:sticky;top:92px}.info p{margin-top:16px}
 dl{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}dl div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding-block:4px;font-size:15px}dt{font-weight:700}dd{color:var(--soft)}
 .todo{color:#b3370f;border-bottom:1px dashed}
@@ -155,9 +156,10 @@ footer{margin-top:clamp(56px,7vw,96px);border-top:1px solid var(--line);padding:
 <section class="wide"><h2>Por dentro</h2><p>Despiece y corte de cada grifería.</p>
 <div class="three"><figure><img src="img/grif-despiece-lavadero.jpg" alt="Despiece y corte de la grifería de lavadero"><figcaption>Lavadero.</figcaption></figure><figure><img src="img/grif-despiece-cocina.jpg" alt="Despiece y corte de la grifería de cocina"><figcaption>Cocina.</figcaption></figure><figure><img src="img/grif-despiece-bano.jpg" alt="Despiece y corte de la grifería de baño"><figcaption>Baño.</figcaption></figure></div></section>
 <section class="wide"><h2>Colores</h2><p>Seis terminaciones para toda la línea.</p><img class="plan" src="img/grif-colores.jpg" alt="Seis esferas con las terminaciones: dos plateadas, una negra, dos rosadas y una dorada"></section>
-<section class="wide"><h2>Medidas generales</h2><p>En milímetros.</p>
-<figure><div class="scroll" tabindex="0" role="group" aria-label="Plano de la grifería de lavadero"><img class="plan" src="img/grif-plano-lavadero.jpg" alt="Vistas acotadas de la grifería de lavadero"></div><figcaption><b>Lavadero.</b></figcaption></figure>
-<figure style="margin-top:24px"><div class="scroll" tabindex="0" role="group" aria-label="Plano de la grifería de baño"><img class="plan" src="img/grif-plano-bano.jpg" alt="Vistas acotadas de la grifería de baño"></div><figcaption><b>Baño.</b></figcaption></figure></section>
+<section class="wide"><h2>Medidas generales</h2><p>En milímetros.<span class="movil"> Deslizá cada plano hacia el costado para verlo completo.</span></p>
+<figure><div class="scroll" tabindex="0" role="group" aria-label="Plano de la grifería de lavadero"><img class="plan" src="img/grif-medidas-lavadero.jpg" alt="Vistas frontal y lateral acotadas de la grifería de lavadero"></div><figcaption><b>Lavadero.</b></figcaption></figure>
+<figure style="margin-top:32px"><div class="scroll" tabindex="0" role="group" aria-label="Plano de la grifería de cocina"><img class="plan" src="img/grif-medidas-cocina.jpg" alt="Vistas frontal y lateral acotadas de la grifería de cocina"></div><figcaption><b>Cocina.</b></figcaption></figure>
+<figure style="margin-top:32px"><div class="scroll" tabindex="0" role="group" aria-label="Plano de la grifería de baño"><img class="plan" src="img/grif-medidas-bano.jpg" alt="Vistas frontal y lateral acotadas de la grifería de baño"></div><figcaption><b>Baño.</b></figcaption></figure></section>
 <a class="back" href="#inicio">Volver a proyectos</a>
 </article>
 <section class="page about" data-v="sobre-mi" hidden><div class="foto"></div>
